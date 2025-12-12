@@ -1,0 +1,8 @@
+pandas
+numpy
+transformers
+torch
+streamlit
+scikit-learn
+nltk
+rouge-score
